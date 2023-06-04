@@ -1,13 +1,14 @@
 BGPView is a simple API that allows consumers to view various types of analytics data about the current state and structure of the internet. This application makes it easy for you to access and utilize this information.
 
 ## Installation
-This application wrriten by python3, so First you need install dependencis
+This application is written in Python 3, so first you need to install the dependencies. Run the following command:
+
 ```bash
 pip install -r requirements.txt
 ```
 
-Also you can add it to your PATH: 
-> I consider your $HOME/bin/ is added to your PATH
+You can also add it to your PATH:
+> Assuming that your $HOME/bin/ is already added to your PATH.
 
 ```bash
 chmod +x ./bgp.py
@@ -65,7 +66,8 @@ options:
 |l|related prefix|
 |r|rir|
 
-When I have `-ref=ip` then I can use this filters `-fsvprl` and so on...
+When using -ref=ip, you can use filters such as -fsvprl and so on.
+> Note: After fetching the data, all the retrieved information is stored in a SQLite database named "cache.db".
 
 ## Examples
 
