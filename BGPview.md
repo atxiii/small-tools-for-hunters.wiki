@@ -8,7 +8,7 @@ pip install -r requirements.txt
 ```
 
 You can also add it to your PATH:
-> Assuming that your $HOME/bin/ is already added to your PATH.
+> Assuming that $HOME/bin/ has already been added to your PATH.
 
 ```bash
 chmod +x ./bgp.py
@@ -34,7 +34,7 @@ options:
   -s, --silent          Silent mode
 
 ```
-| ref | filters that works with ref|
+| ref | filters that work with ref|
 |----------|----------|
 |ip|s,v,p,r,l|
 |asn|s,v,a,n,d,e|
@@ -67,7 +67,7 @@ options:
 |r|rir|
 
 When using -ref=ip, you can use filters such as -fsvprl and so on.
-> Note: After fetching the data, all the retrieved information is stored in a SQLite database named "cache.db".
+> Note: After fetching the data, all the retrieved information is stored in an SQLite database named "cache.db".
 
 ## Examples
 
@@ -80,7 +80,7 @@ echo "216.239.38.120" | bgp -ref=asn
 echo "216.239.38.120" | bgp -ref=asn -fn
 
 # ASN and return name and description
-echo "216.239.38.120" | bgp -ref=asn -fnd
+echo "216.239.38.120" | bgp -ref=asn -find
 
 # file as input
 bgp -i=ips -ref=asn 
