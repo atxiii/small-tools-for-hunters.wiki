@@ -80,7 +80,7 @@ echo "216.239.38.120" | bgp -ref=asn
 echo "216.239.38.120" | bgp -ref=asn -fn
 
 # ASN and return name and description
-echo "216.239.38.120" | bgp -ref=asn -find
+echo "216.239.38.120" | bgp -ref=asn -fnd
 
 # file as input
 bgp -i=ips -ref=asn 
