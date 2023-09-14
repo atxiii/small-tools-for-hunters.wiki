@@ -17,7 +17,7 @@ ln -s $PWD/bgp.py $HOME/bin/bgp
 
 ```
 
-## Usage:
+## Usage
 ```bash
 usage: bgp [-h] [-ref [REF ...]] [-o OUTPUT_FILE] [-i INPUT] [-f FILTER [FILTER ...]] [-s]
 
